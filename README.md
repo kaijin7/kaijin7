@@ -1,4 +1,4 @@
-<!-- KAIJIN7 / PORTFOLIO / EDITION 001 -->
+<!-- KAIJIN7 / SELECTED WORK -->
 
 <pre>
 ╭────────────────────────────────────╮
@@ -9,55 +9,30 @@
 ╰────────────────────────────────────╯
 </pre>
 
-# SANTIAGO ESCOBAR
+# Santiago Escobar
 
-**Software engineering student · Universidad Técnica de Ambato · Ecuador**
+Software engineering student at Universidad Técnica de Ambato, Ecuador. I build interfaces and applications, and I like work that comes with a way to check it.
 
-I like working where correctness has to be demonstrated: a proof the kernel accepts, a permission boundary a test can exercise, or an interface that holds up under real use.
+## 01 / Formal methods · Open Math Agents
 
-<sub>FORMAL METHODS / APPLICATION ENGINEERING / INTERFACES</sub>
+**57% shorter by the official proof-length metric: 1,272 → 545.** I shortened an existing Lean proof of a Kummer carry criterion in the Erdős #396 reduction by using Mathlib's factorization lemmas. The statement did not change, the checker accepted it, and the PR was merged. This is not a solution to the full Erdős problem.
 
----
+[See the merged proof · PR #58216](https://github.com/lefttosolve2/open-math-agents/pull/58216)
 
-<sub>01 / FORMAL METHODS</sub>
+## 02 / Applications · Multi-Junta
 
-### A shorter Lean proof · Open Math Agents
+Contributed to a system for irrigation boards. My work includes transaction-scoped tenant context, identity and data isolation, and operational flows for attendance, fines and payments.
 
-Contributed a shorter proof of an existing Kummer carry criterion in the Erdős #396 reduction. Reusing Mathlib's factorization lemmas removed two helpers and brought the official proof-length metric from **1,272 to 545 (−57%)**. The checker accepted the replacement and the PR was merged. This was a proof refactor, not a solution to the full problem.
+[Persistence isolation · PR #3](https://github.com/tiagz2520/sistema-multi-junta/pull/3) · [Operational core · PR #6](https://github.com/tiagz2520/sistema-multi-junta/pull/6)
 
-**Lean 4 · Mathlib**  
-[View merged PR #58216 ↗](https://github.com/lefttosolve2/open-math-agents/pull/58216)
+## 03 / Interfaces · EduMonitor AI
 
----
+Built the login and course screens. In a later team iteration, I contributed base UI components, the academic-period strip, and session and route handling.
 
-<sub>02 / SYSTEMS</sub>
-
-### Multi-Junta · Water-board management
-
-Contributed to a multi-tenant system for irrigation boards. The merged work covers identity and tenant isolation, platform administration, and operational flows for attendance, fines, payments and inventory. PostgreSQL row-level security enforces tenant boundaries; the PR records migration and browser checks.
-
-**PostgreSQL · Prisma · React · Docker**  
-[Persistence isolation #3 ↗](https://github.com/tiagz2520/sistema-multi-junta/pull/3) · [Platform administration #5 ↗](https://github.com/tiagz2520/sistema-multi-junta/pull/5) · [Operational core #6 ↗](https://github.com/tiagz2520/sistema-multi-junta/pull/6)
+[Login and courses · PR #6](https://github.com/Balseca-Kevin/edumonitor-ai/pull/6) · [UI and access · PR #35](https://github.com/Balseca-Kevin/edumonitor-ai/pull/35)
 
 ---
 
-<sub>03 / INTERFACES</sub>
+**Other studies:** LINK//LAB (Java graph visualization) · Latino → Python (model-driven tooling) · Statistical Comparison Library (C# and xUnit)
 
-### EduMonitor AI · Frontend
-
-Built the login and course screens for a collaborative education project, then implemented the visual identity and access screens in a separate pull request.
-
-**React · Vite · Axios · Vitest**  
-[Login and courses #6 ↗](https://github.com/Balseca-Kevin/edumonitor-ai/pull/6) · [Visual identity #35 ↗](https://github.com/Balseca-Kevin/edumonitor-ai/pull/35)
-
----
-
-<sub>04 / STUDIES</sub>
-
-**LINK//LAB** / Interactive social graph visualization in Java.  
-**Latino → Python** / Model-driven tooling: metamodel, grammar, validation and code generation.  
-**Statistical Comparison Library** / C# coursework built with test-driven development and xUnit.
-
----
-
-<sub>CONTACT /</sub> [LinkedIn ↗](https://www.linkedin.com/in/santiago-escobar-6a3bb52b0/)
+[LinkedIn](https://www.linkedin.com/in/santiago-escobar-6a3bb52b0/)
